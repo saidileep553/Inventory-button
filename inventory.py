@@ -6,6 +6,6 @@ This Project Is Made Using Python
 # Features Incude
 -Add Stock
 -Remove Stock
--Expiry reminder
+-Expiry Reminder
 -Inheritance
--polymorphism
+-Polymorphism
