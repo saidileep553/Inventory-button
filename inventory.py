@@ -8,3 +8,4 @@ This Project Is Made Using Python
 -Remove Stock
 -Expiry reminder
 -Inheritance
+-polymorphism
